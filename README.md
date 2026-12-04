@@ -41,4 +41,4 @@ npm run dev
 
 ## Credits
 
-Created by [Egor Ilin](https://github.com/Jefrry).
+Created by [Egor Ilin](https://jefrry.dev/).
